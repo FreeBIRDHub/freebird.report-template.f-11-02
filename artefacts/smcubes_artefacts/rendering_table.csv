@@ -1,0 +1,3 @@
+MAINTENANCE_AGENCY_ID,TABLE_ID,NAME,CODE,DESCRIPTION,HAS_OPEN_COLUMNS,HAS_OPEN_ROWS,HAS_OPEN_SHEETS,VALID_FROM,VALID_TO
+FREEBIRD,F_11.02,Derivatives - Hedge accounting under National GAAP: Breakdown by type of risk,F_11.02,Derivatives - Hedge accounting under National GAAP: Breakdown by type of risk,False,False,False,2026-03-01,9999-12-31
+FREEBIRD,F_11.02.dp,Derivatives - Hedge accounting under National GAAP: Breakdown by type of risk data points,F_11.02.dp,,False,False,False,2026-03-01,9999-12-31
